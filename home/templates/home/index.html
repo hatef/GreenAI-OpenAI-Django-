@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+    {% load static %}
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    </head>
+
+<body>
+
+    <div class="container">
+    <div class="row">
+        <h1>Green Code Assessment</h1>
+    </div>
+        <div class="row">
+            <div>
+                <form enctype="multipart/form-data">
+                    <label for="formFileLg" class="form-label">Upload the Programming Code</label>
+                     <div class="row">
+                    <input class="form-control form-control-lg" id="formFileLg" type="file">
+                    </div>
+
+                    <div class="row">
+                    <input class="form-control form-control-lg" id="formFileLg" type="submit" value="Upload">
+                    </div>
+                </fom>
+            </div>
+        </div>
+    </div>
+  </div>
+  <input type="file" id="file-input" multiple hidden>
+  <div id="preview-container"></div>
+  <script src="{% static 'home/dad.js' %}"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>       
+
+
+    </body>
+</html>
